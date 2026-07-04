@@ -1,0 +1,7 @@
+gdown
+numpy
+opencv-python
+scikit-learn
+torch
+torchvision
+matplotlib
